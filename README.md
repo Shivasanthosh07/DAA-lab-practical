@@ -76,3 +76,8 @@ SUMMARY OF PRACTICAL 11:Floyd-Warshall Algorithm is a dynamic programming algori
 
 CONCLUSION:The Floyd-Warshall Algorithm was successfully implemented to find the shortest distances between all pairs of vertices in a graph. It updates the distance matrix by considering all possible intermediate vertices and provides the shortest path between every pair of vertices.
 
+PRACTICAL 12 DAA-
+SUMMARY OF PRACTICAL:The Travelling Salesman Problem (TSP) is a combinatorial optimization problem in which a salesman must visit every city exactly once and return to the starting city. The main objective is to find the shortest possible route with minimum total travel cost. It can be solved using techniques such as brute force, dynamic programming, and branch and bound.
+
+CONCLUSION:
+The Travelling Salesman Problem was successfully implemented to find the minimum-cost route that visits all cities exactly once and returns to the starting city. The algorithm calculates the total travel cost for possible routes and identifies the optimal path, helping to minimize the overall travelling distance and cost.
