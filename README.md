@@ -70,3 +70,9 @@ PRACTICAL 10 DAA-
 SUMMARY OF PRACTICAL 10:Kruskal's Algorithm is a greedy algorithm used to find the Minimum Spanning Tree (MST) of a connected, weighted, undirected graph. It sorts all edges in increasing order of their weights and selects the smallest edges without forming any cycles until all vertices are connected.
 
 CONCLUSION:Kruskal's Algorithm was successfully implemented to find the Minimum Spanning Tree with minimum total edge weight. It avoids cycles using the Union-Find method and provides an efficient way to connect all vertices in a graph with minimum cost.
+
+PRACTICAL 11 DAA-
+SUMMARY OF PRACTICAL 11:Floyd-Warshall Algorithm is a dynamic programming algorithm used to find the shortest paths between all pairs of vertices in a weighted graph. It works by checking whether a path through an intermediate vertex gives a shorter distance than the existing path. It can handle negative edge weights but does not support negative weight cycles.
+
+CONCLUSION:The Floyd-Warshall Algorithm was successfully implemented to find the shortest distances between all pairs of vertices in a graph. It updates the distance matrix by considering all possible intermediate vertices and provides the shortest path between every pair of vertices.
+
