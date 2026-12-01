@@ -65,3 +65,8 @@ PRACTICAL 9 DAA-
 SUMMARY OF PRACTICAL 9:Prim's Algorithm is a greedy algorithm used to find the Minimum Spanning Tree (MST) of a weighted, connected graph by repeatedly selecting the minimum-weight edge.
 
 CONCLUSION:Prim's Algorithm efficiently connects all vertices with minimum total edge weight and is useful for network and graph optimization problems.
+
+PRACTICAL 10 DAA-
+SUMMARY OF PRACTICAL 10:Kruskal's Algorithm is a greedy algorithm used to find the Minimum Spanning Tree (MST) of a connected, weighted, undirected graph. It sorts all edges in increasing order of their weights and selects the smallest edges without forming any cycles until all vertices are connected.
+
+CONCLUSION:Kruskal's Algorithm was successfully implemented to find the Minimum Spanning Tree with minimum total edge weight. It avoids cycles using the Union-Find method and provides an efficient way to connect all vertices in a graph with minimum cost.
